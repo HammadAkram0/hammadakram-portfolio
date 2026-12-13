@@ -3,17 +3,17 @@ import { Section } from "./Section";
 
 const jobs = [
   {
-    company: "Xvantech",
-    role: "Business Intelligence Analyst",
-    period: "Aug 2025 – Present",
-    location: "Arizona, USA",
+    company: "Systems Limited",
+    role: "Business Intelligence Engineer",
+    period: "Apr 2026 – Present",
+    location: "Lahore · Dubai Finance (DoF) client",
     bullets: [
-      "Built end-to-end Power BI dashboards for automotive clients covering KPI tracking, GP margin, marketing analytics, call analytics, and payroll reporting",
-      "Optimized an oversized Power BI semantic model by consolidating 900+ DAX measures into approximately 80 through redundancy elimination, relationship restructuring, and DAX rewrites",
-      "Unified five Fivetran-synced platforms, including Google Ads, Tekmetric, Paylocity, 3CX, and NetSuite, into one reporting layer serving 8+ automotive locations",
-      "Built reusable DAX period-switching logic for WTD, MTD, SPLY, and Pace reporting with MST timezone handling",
-      "Engineered Azure SQL views and CTEs for GP analysis and paginated reports, using OPENJSON to parse and enrich call data",
-      "Automated real-time low-sentiment call alerts and call-note workflows with Power Automate and scheduled DAX queries",
+      "Deliver Power BI reporting for the Dubai Finance (DoF) Unified Contact Centre (UCC), serving multiple public-sector entities",
+      "Combined Genesys, Dynamics 365, Kore.ai, and Hive data into a shared semantic model covering contact-center performance, workforce, customer experience, and case management",
+      "Built operational dashboards covering 90+ KPIs, and executive scorecards that combine 19 KPIs into weighted performance scores",
+      "Migrated reporting to a new Microsoft Fabric architecture with a Direct Lake semantic model on a Gold lakehouse, rebuilding KPI measures on new fact and dimension tables",
+      "Implemented Row-Level Security, documented KPI logic for audit and handover, and automated PDF report delivery with Power Automate",
+      "Built Change Management and ITSM dashboards on ManageEngine data, and deployed reports to Power BI Report Server for a network without Power BI Service access",
     ],
   },
   {
