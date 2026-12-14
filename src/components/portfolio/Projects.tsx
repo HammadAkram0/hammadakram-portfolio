@@ -170,6 +170,10 @@ const projects: Project[] = [
   },
 ];
 
+// Live Power BI links are paused while the Power BI license is inactive.
+// Set this to true to show the "Live" / "View Live Dashboard" buttons again.
+const SHOW_LIVE_LINKS = false;
+
 const visibleProjects = projects.filter((p) => !p.hidden);
 
 export function Projects() {
@@ -248,7 +252,7 @@ export function Projects() {
                 >
                   View Details
                 </button>
-                {p.link && (
+                {SHOW_LIVE_LINKS && p.link && (
                   <a
                     href={p.link}
                     target="_blank"
@@ -375,7 +379,7 @@ function ProjectModal({
               ))}
             </div>
 
-            {project.link && (
+            {SHOW_LIVE_LINKS && project.link && (
               <a
                 href={project.link}
                 target="_blank"
