@@ -16,9 +16,8 @@ export function About() {
             With over <span className="text-foreground font-semibold">5 years of experience</span>{" "}
             in the data domain, my work spans BI engineering and analytics engineering—from data
             integration and warehouse design to executive dashboards and performance optimization.
-            At Systems Limited, I build Power BI and Microsoft Fabric reporting for a government
-            contact-center program, covering operations, workforce, customer experience, and
-            executive scorecards.
+            At Xvantech, I build automotive reporting solutions across operations, finance,
+            marketing, HR, and customer analytics.
           </p>
           <p>
             I'm <span className="text-foreground font-semibold">5× Microsoft Certified</span> across
