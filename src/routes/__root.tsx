@@ -1,4 +1,4 @@
-import { Outlet, Link, createRootRoute, HeadContent, Scripts } from "@tanstack/react-router";
+import { Outlet, Link, createRootRoute, HeadContent } from "@tanstack/react-router";
 
 import appCss from "../styles.css?url";
 
@@ -53,17 +53,15 @@ export const Route = createRootRoute({
   notFoundComponent: NotFoundComponent,
 });
 
+// This is a client-only app mounted into #root (see index.html), so the shell must not
+// render its own <html>/<head>/<body>. Doing so makes React take over document.body and
+// sends React's event lookup into an endless loop when a dialog portals to the body.
 function RootShell({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
-      <head>
-        <HeadContent />
-      </head>
-      <body>
-        {children}
-        <Scripts />
-      </body>
-    </html>
+    <>
+      <HeadContent />
+      {children}
+    </>
   );
 }
 
