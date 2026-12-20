@@ -71,43 +71,6 @@ const projects: Project[] = [
     tags: ["Power BI", "DAX", "Data Modeling", "Power Automate"],
   },
   {
-    id: "order-book-sales-analytics",
-    image: orderBookCover,
-    gallery: [orderBook1, orderBook2, orderBook3, orderBook4],
-    title: "Order Book & Sales Analytics Dashboard",
-    client: "Client project · UK importer (via North Star)",
-    tagline:
-      "Power BI order book for a UK importer supplying major retailers: order value, volume, products and margin by customer and supplier.",
-    description:
-      "A Power BI order book for a UK importer that sources products from overseas factories and supplies major retailers. Sales orders are linked to their purchase orders and to the factories' shipping trackers, so the business sees every open order in one place. The report breaks orders down by customer and supplier across order value, number of orders, units, unique products and gross margin, with newness vs continuity analysis by season and monthly trends by delivery date and sales order date. Data comes from an Azure SQL warehouse (ERP data), SharePoint Excel files and a SharePoint folder of factory trackers combined in Power Query.",
-    highlights: [
-      "KPI cards for order value, orders, units, unique products and gross margin",
-      "Customer and supplier views with a chart switcher (value, orders, units)",
-      "Newness vs continuity value by customer and season",
-      "Monthly trends by delivery date and by sales order date",
-      "GBP/USD currency switch and margin show/hide toggle",
-    ],
-    tags: ["Power BI", "DAX", "Power Query", "Azure SQL", "SharePoint"],
-  },
-  {
-    id: "delivery-performance-scorecard",
-    image: deliveryCover,
-    gallery: [delivery1, delivery2],
-    title: "Customer Delivery Performance Scorecard",
-    client: "Client project · UK importer (via North Star)",
-    tagline:
-      "Scorecard measuring on-time delivery success and issue rates by customer and factory against a 96% target.",
-    description:
-      "A delivery performance scorecard built on the same order book model. For each customer and each factory it shows sales order value, orders, units and unique products alongside the success rate, issue rate and overall performance score, colour-coded against a 96% target. A breakdown table separates delays by cause, including the importer's own delays, customer-side delays and quality issues, so the team can see where problems start. Filters cover order status, customer, supplier, required date and confirmed handover date, with a GBP/USD switch.",
-    highlights: [
-      "Performance score per customer and per factory against a 96% target",
-      "Success rate and issue rate with green/red status markers",
-      "Delays split by cause: internal, customer and quality",
-      "Handover-date and required-date filters for any period",
-    ],
-    tags: ["Power BI", "DAX", "KPI Scorecard", "Data Modeling", "Azure SQL"],
-  },
-  {
     id: "operational",
     image: operational,
     title: "Operational Performance Dashboard",
@@ -144,22 +107,41 @@ const projects: Project[] = [
     tags: ["Microsoft Fabric", "Lakehouse", "Power BI", "SQL Server"],
   },
   {
-    id: "automotive",
-    image: automotive,
-    title: "Profitability & Performance Dashboard",
-    client: "Automotive Group · Executive BI",
+    id: "order-book-sales-analytics",
+    image: orderBookCover,
+    gallery: [orderBook1, orderBook2, orderBook3, orderBook4],
+    title: "Order Book & Sales Analytics Dashboard",
+    client: "Client project · UK importer",
     tagline:
-      "Executive view of revenue, gross profit, net income and absorption across multiple automotive business units.",
+      "Power BI order book for a UK importer supplying major retailers: order value, volume, products and margin by customer and supplier.",
     description:
-      "An executive-level financial and operational dashboard analysing profitability across multiple automotive business units. It consolidates revenue, cost and profitability into a single interactive view so leadership can monitor performance, spot trends and make data-driven decisions. Includes KPI summary cards (Total Revenue, Gross Profit, Net Income, Margins, Fixed Absorption Rate), monthly revenue trends, company-level comparisons and drilldowns by company / location / time period.",
+      "A Power BI order book for a UK importer that sources products from overseas factories and supplies major retailers. Sales orders are linked to their purchase orders and to the factories' shipping trackers, so the business sees every open order in one place. The report breaks orders down by customer and supplier across order value, number of orders, units, unique products and gross margin, with newness vs continuity analysis by season and monthly trends by delivery date and sales order date. Data comes from an Azure SQL warehouse (ERP data), SharePoint Excel files and a SharePoint folder of factory trackers combined in Power Query.",
     highlights: [
-      "KPI cards: Revenue, GP, Net Income, FAR",
-      "Monthly revenue trend with seasonality",
-      "Company-level performance comparison",
-      "Interactive filters & partner drill-through",
+      "KPI cards for order value, orders, units, unique products and gross margin",
+      "Customer and supplier views with a chart switcher (value, orders, units)",
+      "Newness vs continuity value by customer and season",
+      "Monthly trends by delivery date and by sales order date",
+      "GBP/USD currency switch and margin show/hide toggle",
     ],
-    tags: ["Power BI", "Financial Reporting", "SQL Server", "DAX"],
-    link: "https://app.powerbi.com/view?r=eyJrIjoiNjU4ZGRlYWQtZmVmNy00NWE5LTljYTgtOTMxOWI3ZjkxNmJmIiwidCI6IjgzZTI1ZmUwLWIwOGUtNDQxZC05NmUzLTA5YzVhZmU5YTBjZCIsImMiOjl9",
+    tags: ["Power BI", "DAX", "Power Query", "Azure SQL", "SharePoint"],
+  },
+  {
+    id: "delivery-performance-scorecard",
+    image: deliveryCover,
+    gallery: [delivery1, delivery2],
+    title: "Customer Delivery Performance Scorecard",
+    client: "Client project · UK importer",
+    tagline:
+      "Scorecard measuring on-time delivery success and issue rates by customer and factory against a 96% target.",
+    description:
+      "A delivery performance scorecard built on the same order book model. For each customer and each factory it shows sales order value, orders, units and unique products alongside the success rate, issue rate and overall performance score, colour-coded against a 96% target. A breakdown table separates delays by cause, including the importer's own delays, customer-side delays and quality issues, so the team can see where problems start. Filters cover order status, customer, supplier, required date and confirmed handover date, with a GBP/USD switch.",
+    highlights: [
+      "Performance score per customer and per factory against a 96% target",
+      "Success rate and issue rate with green/red status markers",
+      "Delays split by cause: internal, customer and quality",
+      "Handover-date and required-date filters for any period",
+    ],
+    tags: ["Power BI", "DAX", "KPI Scorecard", "Data Modeling", "Azure SQL"],
   },
   {
     id: "cost",
@@ -178,6 +160,24 @@ const projects: Project[] = [
     ],
     tags: ["Power BI", "DAX", "Financial Analysis", "Excel"],
     link: "https://app.powerbi.com/view?r=eyJrIjoiZmU3MDU0YTAtM2QyYy00ZmZjLWFmMTktNmUxNWI5NjU0NGI4IiwidCI6IjI1Y2UwMjYxLWJiZDYtNDljZC1hMWUyLTU0MjYwODg2ZDE1OSJ9",
+  },
+  {
+    id: "automotive",
+    image: automotive,
+    title: "Profitability & Performance Dashboard",
+    client: "Automotive Group · Executive BI",
+    tagline:
+      "Executive view of revenue, gross profit, net income and absorption across multiple automotive business units.",
+    description:
+      "An executive-level financial and operational dashboard analysing profitability across multiple automotive business units. It consolidates revenue, cost and profitability into a single interactive view so leadership can monitor performance, spot trends and make data-driven decisions. Includes KPI summary cards (Total Revenue, Gross Profit, Net Income, Margins, Fixed Absorption Rate), monthly revenue trends, company-level comparisons and drilldowns by company / location / time period.",
+    highlights: [
+      "KPI cards: Revenue, GP, Net Income, FAR",
+      "Monthly revenue trend with seasonality",
+      "Company-level performance comparison",
+      "Interactive filters & partner drill-through",
+    ],
+    tags: ["Power BI", "Financial Reporting", "SQL Server", "DAX"],
+    link: "https://app.powerbi.com/view?r=eyJrIjoiNjU4ZGRlYWQtZmVmNy00NWE5LTljYTgtOTMxOWI3ZjkxNmJmIiwidCI6IjgzZTI1ZmUwLWIwOGUtNDQxZC05NmUzLTA5YzVhZmU5YTBjZCIsImMiOjl9",
   },
   {
     id: "sales",
