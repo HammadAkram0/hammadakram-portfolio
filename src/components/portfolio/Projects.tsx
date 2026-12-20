@@ -7,11 +7,20 @@ import automotive from "@/assets/dashboard-automotive.png";
 import cost from "@/assets/dashboard-cost.png";
 import sales from "@/assets/dashboard-sales.png";
 import orders from "@/assets/dashboard-orders.png";
+import orderBookCover from "@/assets/project-order-book-cover.jpg";
+import orderBook1 from "@/assets/project-order-book-1.jpg";
+import orderBook2 from "@/assets/project-order-book-2.jpg";
+import orderBook3 from "@/assets/project-order-book-3.jpg";
+import orderBook4 from "@/assets/project-order-book-4.jpg";
+import deliveryCover from "@/assets/project-delivery-cover.jpg";
+import delivery1 from "@/assets/project-delivery-1.jpg";
+import delivery2 from "@/assets/project-delivery-2.jpg";
 import { ExternalLink, X, ArrowUpRight } from "lucide-react";
 
 type Project = {
   id: string;
   image?: string;
+  gallery?: string[];
   outcome?: string;
   repository?: string;
   title: string;
@@ -60,6 +69,43 @@ const projects: Project[] = [
       "Row-Level Security, source documentation, and automated PDF delivery",
     ],
     tags: ["Power BI", "DAX", "Data Modeling", "Power Automate"],
+  },
+  {
+    id: "order-book-sales-analytics",
+    image: orderBookCover,
+    gallery: [orderBook1, orderBook2, orderBook3, orderBook4],
+    title: "Order Book & Sales Analytics Dashboard",
+    client: "Client project · UK importer (via North Star)",
+    tagline:
+      "Power BI order book for a UK importer supplying major retailers: order value, volume, products and margin by customer and supplier.",
+    description:
+      "A Power BI order book for a UK importer that sources products from overseas factories and supplies major retailers. Sales orders are linked to their purchase orders and to the factories' shipping trackers, so the business sees every open order in one place. The report breaks orders down by customer and supplier across order value, number of orders, units, unique products and gross margin, with newness vs continuity analysis by season and monthly trends by delivery date and sales order date. Data comes from an Azure SQL warehouse (ERP data), SharePoint Excel files and a SharePoint folder of factory trackers combined in Power Query.",
+    highlights: [
+      "KPI cards for order value, orders, units, unique products and gross margin",
+      "Customer and supplier views with a chart switcher (value, orders, units)",
+      "Newness vs continuity value by customer and season",
+      "Monthly trends by delivery date and by sales order date",
+      "GBP/USD currency switch and margin show/hide toggle",
+    ],
+    tags: ["Power BI", "DAX", "Power Query", "Azure SQL", "SharePoint"],
+  },
+  {
+    id: "delivery-performance-scorecard",
+    image: deliveryCover,
+    gallery: [delivery1, delivery2],
+    title: "Customer Delivery Performance Scorecard",
+    client: "Client project · UK importer (via North Star)",
+    tagline:
+      "Scorecard measuring on-time delivery success and issue rates by customer and factory against a 96% target.",
+    description:
+      "A delivery performance scorecard built on the same order book model. For each customer and each factory it shows sales order value, orders, units and unique products alongside the success rate, issue rate and overall performance score, colour-coded against a 96% target. A breakdown table separates delays by cause, including the importer's own delays, customer-side delays and quality issues, so the team can see where problems start. Filters cover order status, customer, supplier, required date and confirmed handover date, with a GBP/USD switch.",
+    highlights: [
+      "Performance score per customer and per factory against a 96% target",
+      "Success rate and issue rate with green/red status markers",
+      "Delays split by cause: internal, customer and quality",
+      "Handover-date and required-date filters for any period",
+    ],
+    tags: ["Power BI", "DAX", "KPI Scorecard", "Data Modeling", "Azure SQL"],
   },
   {
     id: "operational",
@@ -330,14 +376,28 @@ function ProjectModal({
             </button>
           </div>
 
-          {project.image && (
-            <div className="p-3 md:p-5 bg-background/40 border-b border-border">
-              <img
-                src={project.image}
-                alt={project.title}
-                className="w-full h-auto object-top rounded-md"
-              />
+          {project.gallery && project.gallery.length > 0 ? (
+            <div className="p-3 md:p-5 bg-background/40 border-b border-border space-y-4">
+              {project.gallery.map((src, i) => (
+                <img
+                  key={src}
+                  src={src}
+                  alt={`${project.title} – view ${i + 1}`}
+                  loading="lazy"
+                  className="w-full h-auto object-top rounded-md"
+                />
+              ))}
             </div>
+          ) : (
+            project.image && (
+              <div className="p-3 md:p-5 bg-background/40 border-b border-border">
+                <img
+                  src={project.image}
+                  alt={project.title}
+                  className="w-full h-auto object-top rounded-md"
+                />
+              </div>
+            )
           )}
 
           <div className="p-6 md:p-8">
