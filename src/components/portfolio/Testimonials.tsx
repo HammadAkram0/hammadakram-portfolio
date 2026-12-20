@@ -1,10 +1,21 @@
 import { Section } from "./Section";
 import { Quote, Linkedin } from "lucide-react";
+import jonathan from "@/assets/testimonial-jonathan.jpg";
 import ghislain from "@/assets/testimonial-ghislain.jpg";
 import hamza from "@/assets/testimonial-hamza.jpg";
 import ateeb from "@/assets/testimonial-ateeb.jpg";
 
 const testimonials = [
+  {
+    initials: "JF",
+    image: jonathan,
+    color: "from-sky-400 to-blue-500",
+    name: "Jonathan Frick",
+    role: "Vice President, Technology & Reporting",
+    relation: "Client · August 2025",
+    linkedin: "https://www.linkedin.com/in/jonathan-frick-97009a44/",
+    text: "Hammad, my reporting guru, has helped me with getting reporting up and running. He is the mastermind behind a new dashboard for our clients, which has been identified as a key differentiator in the market and will help us make the sale and attract new clients.",
+  },
   {
     initials: "GL",
     image: ghislain,
@@ -45,7 +56,7 @@ export function Testimonials() {
       title="What People Say"
       subtitle="// Recommendations from colleagues and clients."
     >
-      <div className="grid md:grid-cols-3 gap-6">
+      <div className="grid md:grid-cols-2 gap-6">
         {testimonials.map((t) => (
           <figure
             key={t.name}
