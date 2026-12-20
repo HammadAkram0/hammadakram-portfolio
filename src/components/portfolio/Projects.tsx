@@ -92,8 +92,7 @@ const projects: Project[] = [
     id: "wwi",
     image: wwi,
     title: "Wide World Importers Sales Dashboard",
-    client: "Sample-data project · Microsoft Fabric",
-    repository: "https://github.com/HammadAkram0/Microsoft-Fabric-WWI-Data-Engineering-Project",
+    client: "Microsoft Fabric",
     tagline:
       "End-to-end Fabric solution turning raw operational data into a polished sales analytics experience.",
     description:
@@ -224,7 +223,7 @@ const visibleProjects = projects.filter((p) => !p.hidden);
 
 export function Projects() {
   const [open, setOpen] = useState<Project | null>(null);
-  const trigger = useRef<HTMLButtonElement | null>(null);
+  const trigger = useRef<HTMLElement | null>(null);
 
   return (
     <Section
@@ -239,7 +238,13 @@ export function Projects() {
             key={p.id}
             className="group text-left glass rounded-xl overflow-hidden hover:border-primary/50 hover:-translate-y-1 transition-all duration-500 shadow-card-soft flex flex-col"
           >
-            <div className="relative bg-secondary p-3 border-b border-border">
+            <div
+              className="relative bg-secondary p-3 border-b border-border cursor-pointer"
+              onClick={(e) => {
+                trigger.current = e.currentTarget;
+                setOpen(p);
+              }}
+            >
               <div className="flex items-center gap-1.5 mb-2">
                 <span className="w-2 h-2 rounded-full bg-red-500/60" />
                 <span className="w-2 h-2 rounded-full bg-yellow-500/60" />
@@ -267,7 +272,13 @@ export function Projects() {
               <p className="text-[11px] font-mono text-primary mb-1.5 uppercase tracking-wider">
                 {p.client}
               </p>
-              <h3 className="text-lg font-bold mb-2 group-hover:text-primary transition-colors flex items-center gap-2">
+              <h3
+                className="text-lg font-bold mb-2 group-hover:text-primary transition-colors flex items-center gap-2 cursor-pointer"
+                onClick={(e) => {
+                  trigger.current = e.currentTarget;
+                  setOpen(p);
+                }}
+              >
                 {p.title}
                 <ArrowUpRight
                   size={16}
