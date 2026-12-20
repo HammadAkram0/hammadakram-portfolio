@@ -305,7 +305,7 @@ export function Projects() {
                     setOpen(p);
                   }}
                   aria-label={`View details: ${p.title}`}
-                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-primary text-primary-foreground font-mono text-xs font-semibold hover:shadow-glow transition-all"
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-primary text-primary-foreground font-mono text-xs font-semibold hover:shadow-glow hover:-translate-y-0.5 transition-all"
                 >
                   View Details
                 </button>

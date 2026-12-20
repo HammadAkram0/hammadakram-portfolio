@@ -207,6 +207,12 @@
   animation: blink 1s steps(1) infinite;
 }
 
+/* Tailwind v4 does not generate variants for plain utility classes, so the
+   hover glow used on buttons is defined explicitly here. */
+.hover\:shadow-glow:hover {
+  box-shadow: var(--shadow-glow);
+}
+
 .project-overlay {
   position: fixed;
   inset: 0;
