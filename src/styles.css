@@ -213,6 +213,12 @@
   box-shadow: var(--shadow-glow);
 }
 
+/* Tailwind v4 no longer gives buttons a pointer cursor by default. */
+button:not(:disabled),
+[role="button"]:not([aria-disabled="true"]) {
+  cursor: pointer;
+}
+
 .project-overlay {
   position: fixed;
   inset: 0;
