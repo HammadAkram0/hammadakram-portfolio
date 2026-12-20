@@ -29,7 +29,7 @@ const jobs = [
       "Added forecast and margin reporting against base and stretch targets, with margin by customer and supplier, comparisons with last year and a GBP/USD switch",
       "Built revenue reporting from completed, uninvoiced and parked invoices plus accruals, with invoice-to-sales-order reconciliation",
       "Built weekly sell-through reports across 11 retailers, with 6-week averages, same-week-last-year comparisons, and drillthrough and tooltip pages",
-      "Implemented row-level security so each user only sees the data they are meant to",
+      "Implemented row-level security to control which data each user can access across all reports",
     ],
   },
   {
