@@ -17,6 +17,22 @@ const jobs = [
     ],
   },
   {
+    company: "North Star",
+    role: "Senior BI Engineer",
+    period: "Apr 2025 – Sep 2026",
+    location: "Remote · London, UK",
+    bullets: [
+      "Built enterprise Power BI reporting for a UK import and supply business that sells to major retailers, covering sales orders, purchase orders, supplier shipments and forecasts",
+      "Integrated an Azure SQL warehouse (ERP data), SharePoint Excel files and factory tracker workbooks, and combined them in Power Query so all the reports run from one model",
+      "Created custom visuals with Deneb and DAX-driven SVG, including KPI cards and progress bars that compare current performance with the same period last year",
+      "Set up order risk and delay tracking in DAX, flagging missing handover dates, late deliveries and pending approvals, with delays tagged by cause and factories and customers scored against a 96% target",
+      "Added forecast and margin reporting against base and stretch targets, with margin by customer and supplier, comparisons with last year and a GBP/USD switch",
+      "Built revenue reporting from completed, uninvoiced and parked invoices plus accruals, with invoice-to-sales-order reconciliation",
+      "Built weekly sell-through reports across 11 retailers, with 6-week averages, same-week-last-year comparisons, and drillthrough and tooltip pages",
+      "Implemented row-level security so each user only sees the data they are meant to",
+    ],
+  },
+  {
     company: "Tkxel",
     role: "Data Analytics Engineer",
     period: "Mar 2025 – Mar 2026",
