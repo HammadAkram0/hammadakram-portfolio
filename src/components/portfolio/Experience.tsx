@@ -4,16 +4,16 @@ import { Section } from "./Section";
 const jobs = [
   {
     company: "Systems Limited",
-    role: "Data Analytics Consultant",
+    role: "Business Intelligence Engineer",
     period: "Apr 2026 – Present",
-    location: "Lahore",
+    location: "Lahore · Dubai Finance (DoF) client",
     bullets: [
-      "Unified Genesys, Dynamics 365, Kore.ai, and Hive data into a single Power BI model for multiple public-sector entities",
-      "Delivered operational, ITSM, and customer experience dashboards covering 90+ KPIs, including live queue volumes, agent status, and SLA compliance",
-      "Built executive scorecards consolidating 19 KPIs into weighted performance scores with custom DAX-generated SVG visuals",
-      "Implemented Row-Level Security and role-specific views, and documented KPI definitions, DAX logic, and source systems for audit and handover",
-      "Resolved pipeline, data quality, and modeling issues, including bridge tables and inconsistent channel definitions",
-      "Automated recurring reporting and scheduled PDF delivery with Power Automate",
+      "Deliver Power BI reporting for the Dubai Finance (DoF) Unified Contact Centre (UCC), serving multiple public-sector entities",
+      "Combined Genesys, Dynamics 365, Kore.ai, and Hive data into a shared semantic model covering contact-center performance, workforce, customer experience, and case management",
+      "Built operational dashboards covering 90+ KPIs, and executive scorecards that combine 19 KPIs into weighted performance scores",
+      "Migrated reporting to a new Microsoft Fabric architecture with a Direct Lake semantic model on a Gold lakehouse, rebuilding KPI measures on new fact and dimension tables",
+      "Implemented Row-Level Security, documented KPI logic for audit and handover, and automated PDF report delivery with Power Automate",
+      "Built Change Management and ITSM dashboards on ManageEngine data, and deployed reports to Power BI Report Server for a network without Power BI Service access",
     ],
   },
   {

@@ -65,7 +65,7 @@ export function Hero() {
             </div>
           </div>
           <div className="absolute -bottom-3 -right-3 glass rounded-lg px-3 py-2 font-mono text-[11px] shadow-card-soft">
-            <span className="text-primary">●</span> <span className="text-muted-foreground">4+ years exp</span>
+            <span className="text-primary">●</span> <span className="text-muted-foreground">5+ years exp</span>
           </div>
         </div>
       </div>
