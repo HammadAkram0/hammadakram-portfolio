@@ -1,9 +1,13 @@
 import { Section } from "./Section";
 import { Quote, Linkedin } from "lucide-react";
+import ghislain from "@/assets/testimonial-ghislain.jpg";
+import hamza from "@/assets/testimonial-hamza.jpg";
+import ateeb from "@/assets/testimonial-ateeb.jpg";
 
 const testimonials = [
   {
     initials: "GL",
+    image: ghislain,
     color: "from-amber-400 to-orange-500",
     name: "Ghislain Lauzin",
     role: "Business Development & BI",
@@ -13,6 +17,7 @@ const testimonials = [
   },
   {
     initials: "HZ",
+    image: hamza,
     color: "from-violet-400 to-fuchsia-500",
     name: "Hamza Zafar",
     role: "UI/UX Designer · ML Engineer",
@@ -22,6 +27,7 @@ const testimonials = [
   },
   {
     initials: "MA",
+    image: ateeb,
     color: "from-emerald-400 to-teal-500",
     name: "Muhammad Ateeb Shakeel",
     role: "Client Success Specialist",
@@ -50,9 +56,18 @@ export function Testimonials() {
               {t.text}
             </blockquote>
             <figcaption className="flex items-center gap-3 pt-4 border-t border-border">
-              <div className={`w-11 h-11 rounded-full bg-gradient-to-br ${t.color} flex items-center justify-center font-bold text-white text-sm shadow-lg shrink-0`}>
-                {t.initials}
-              </div>
+              {t.image ? (
+                <img
+                  src={t.image}
+                  alt={t.name}
+                  loading="lazy"
+                  className="w-11 h-11 rounded-full object-cover ring-2 ring-primary/30 shadow-lg shrink-0"
+                />
+              ) : (
+                <div className={`w-11 h-11 rounded-full bg-gradient-to-br ${t.color} flex items-center justify-center font-bold text-white text-sm shadow-lg shrink-0`}>
+                  {t.initials}
+                </div>
+              )}
               <div className="min-w-0 flex-1">
                 <div className="flex items-center gap-1.5">
                   <span className="font-semibold text-foreground text-sm truncate">{t.name}</span>
