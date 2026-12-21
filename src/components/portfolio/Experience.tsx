@@ -19,7 +19,7 @@ const jobs = [
   {
     company: "North Star",
     role: "Senior BI Engineer",
-    period: "Apr 2025 – Sep 2026",
+    period: "Apr 2025 – Jun 2026",
     location: "Remote · London, UK",
     bullets: [
       "Built enterprise Power BI reporting for a UK import and supply business that sells to major retailers, covering sales orders, purchase orders, supplier shipments and forecasts",
